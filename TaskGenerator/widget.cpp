@@ -16,7 +16,7 @@
 
  */
 
-#include <QGroupBox>
+#include <QGroupBox> 
 #include <QMdiSubWindow>
 #include <QVBoxLayout>
 
@@ -117,14 +117,12 @@ void TaskGen::Component::execute()
 void TaskGen::Component::initParameters()
 {
   this->setValue<double>(TaskGen::PARAMETER::FREQ, 1.0);
-  this->setValue<double>(TaskGen::PARAMETER::AMPLITUDE, 1.0);
   this->setValue<uint64_t>(TaskGen::PARAMETER::_ISI_LEN_, 16);
-  this->setValue<double>(TaskGen::PARAMETER::_ISI_DATA_, 0.0);
+  this->setValue<double>(TaskGen::PARAMETER::_SIGNAL_BASE_, 0.0);
   this->setValue<uint64_t>(TaskGen::PARAMETER::_IF_LEN_, 2);
-  this->setValue<double>(TaskGen::PARAMETER::_IF_DATA_, 15.0);
   this->setValue<uint64_t>(TaskGen::PARAMETER::_TASK_LEN_, 100);
   this->setValue<uint64_t>(TaskGen::PARAMETER::_RR_LEN_, 2);
-  this->setValue<double>(TaskGen::PARAMETER::_RR_DATA_, 15.0);
+  this->setValue<double>(TaskGen::PARAMETER::_SIGNAL_OFFSET_, 0.0);
   this->setValue<uint64_t>(TaskGen::PARAMETER::N_REPEAT, 5);
   this->dt = static_cast<double>(RT::OS::getPeriod()) * 1e-9;
   this->initStimulus();
@@ -134,19 +132,22 @@ void TaskGen::Component::initStimulus()
 {
   this->dt = static_cast<double>(RT::OS::getPeriod()) * 1e-9;
   auto freq      = getValue<double>(TaskGen::PARAMETER::FREQ);
-  auto amplitude = getValue<double>(TaskGen::PARAMETER::AMPLITUDE);
   auto isi_len   = getValue<uint64_t>(TaskGen::PARAMETER::_ISI_LEN_);
-  auto isi_data  = getValue<double>(TaskGen::PARAMETER::_ISI_DATA_);
+  auto signal_base  = getValue<double>(TaskGen::PARAMETER::_SIGNAL_BASE_);
   auto if_len    = getValue<uint64_t>(TaskGen::PARAMETER::_IF_LEN_);
-  auto if_data   = getValue<double>(TaskGen::PARAMETER::_IF_DATA_);
+  auto signal_offset   = getValue<double>(TaskGen::PARAMETER::_SIGNAL_OFFSET_);
   auto task_len  = getValue<uint64_t>(TaskGen::PARAMETER::_TASK_LEN_);
   auto rr_len    = getValue<uint64_t>(TaskGen::PARAMETER::_RR_LEN_);
-  auto rr_data   = getValue<double>(TaskGen::PARAMETER::_RR_DATA_);
   auto n_repeat  = getValue<uint64_t>(TaskGen::PARAMETER::N_REPEAT);
+  auto dist = getValue<double>(TaskGen::PARAMETER::DIST);
+  auto alpha = getValue<double>(TaskGen::PARAMETER::ALPHA);
+  std::array<double, 3> max_forces = {getValue<double>(TaskGen::PARAMETER::MAX_FORCE_1),
+                                      getValue<double>(TaskGen::PARAMETER::MAX_FORCE_2),
+                                      getValue<double>(TaskGen::PARAMETER::MAX_FORCE_3)};
 
   testWave.clear();
-  testWave.init(freq, n_repeat, isi_len, isi_data, if_len, if_data,
-                  task_len, this->dt, rr_len, rr_data, amplitude);
+  testWave.init(freq, n_repeat, isi_len, signal_base, if_len, signal_offset,
+                  task_len, this->dt, rr_len, dist, alpha, max_forces);
 
   trackerWave.clear();
   trackerWave.init(freq, n_repeat, isi_len, if_len,

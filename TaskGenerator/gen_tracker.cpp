@@ -13,7 +13,7 @@ GeneratorTracker::GeneratorTracker()
     , m_if_len(2)
     , m_task_len(100)
     , m_rr_len(2)
-    , m_repeat_tracker(0)
+    , m_repeat_tracker(0) 
     , m_total_len(0)
     , m_output(0)
 {
@@ -69,5 +69,5 @@ std::optional<double> GeneratorTracker::set_output(int index){
     }else if(index <= total_samples){
         return 10.0;
     }
-    return std::numeric_limits<double>::quiet_NaN();
+    return std::nullopt;
 }

@@ -13,7 +13,7 @@ class Object;
 }
 
 #include "scope.hpp"
-class QTabWidget;
+class QTabWidget; 
 class QGroupBox;
 class QVBoxLayout;
 class QLineEdit;

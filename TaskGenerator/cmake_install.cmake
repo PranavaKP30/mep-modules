@@ -1,4 +1,4 @@
-# Install script for directory: /home/ws3/Documents/rtxi_modules/TaskGenerator
+# Install script for directory: /home/ws3/Documents/NEU_MNL/TaskGenerator
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -51,7 +51,7 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
   if(CMAKE_ERROR_ON_ABSOLUTE_INSTALL_DESTINATION)
     message(FATAL_ERROR "ABSOLUTE path INSTALL DESTINATION forbidden (by caller): ${CMAKE_ABSOLUTE_DESTINATION_FILES}")
   endif()
-  file(INSTALL DESTINATION "/usr/local/bin/rtxi_modules" TYPE MODULE FILES "/home/ws3/Documents/rtxi_modules/TaskGenerator/libTaskGenerator.so")
+  file(INSTALL DESTINATION "/usr/local/bin/rtxi_modules" TYPE MODULE FILES "/home/ws3/Documents/NEU_MNL/TaskGenerator/libTaskGenerator.so")
   if(EXISTS "$ENV{DESTDIR}/usr/local/bin/rtxi_modules/libTaskGenerator.so" AND
      NOT IS_SYMLINK "$ENV{DESTDIR}/usr/local/bin/rtxi_modules/libTaskGenerator.so")
     if(CMAKE_INSTALL_DO_STRIP)
@@ -68,5 +68,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/home/ws3/Documents/rtxi_modules/TaskGenerator/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/home/ws3/Documents/NEU_MNL/TaskGenerator/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")

@@ -18,7 +18,7 @@
 
 #include <QComboBox>
 #include <string>
-
+ 
 
 #include "gen_tracker.h"
 #include "gen_test.h"
@@ -32,15 +32,18 @@ constexpr std::string_view MODULE_NAME = "Task Generator";
 enum PARAMETER : Widgets::Variable::Id
 {
   FREQ,
-  AMPLITUDE,
   _ISI_LEN_,
-  _ISI_DATA_,
+  _SIGNAL_BASE_,
   _IF_LEN_,
-  _IF_DATA_,
+  _SIGNAL_OFFSET_,
   _TASK_LEN_,
   _RR_LEN_,
-  _RR_DATA_,
-  N_REPEAT
+  N_REPEAT, 
+  MAX_FORCE_1,
+  MAX_FORCE_2,
+  MAX_FORCE_3,
+  ALPHA,
+  DIST
 };
 
 inline std::vector<Widgets::Variable::Info> get_default_vars()
@@ -51,19 +54,14 @@ inline std::vector<Widgets::Variable::Info> get_default_vars()
        "Frequency (Hz)",
        Widgets::Variable::DOUBLE_PARAMETER,
        1.0},
-      {PARAMETER::AMPLITUDE,
-       "Amplitude (V)",
-       "Amplitude of the task signal",
-       Widgets::Variable::DOUBLE_PARAMETER,
-       1.0},
       {PARAMETER::_ISI_LEN_,
        "ISI Length",
        "Length (in samples) of the inter-stimulus interval",
        Widgets::Variable::UINT_PARAMETER,
        uint64_t{16}},
-      {PARAMETER::_ISI_DATA_,
-       "ISI Data",
-       "Output value during ISI",
+      {PARAMETER::_SIGNAL_BASE_,
+       "Signal Base",
+       "Base ISI voltage",
        Widgets::Variable::DOUBLE_PARAMETER,
        0.0},
       {PARAMETER::_IF_LEN_,
@@ -71,11 +69,11 @@ inline std::vector<Widgets::Variable::Info> get_default_vars()
        "Length (in samples) of the inter-flash interval",
        Widgets::Variable::UINT_PARAMETER,
        uint64_t{2}},
-      {PARAMETER::_IF_DATA_,
-       "IF Data",
-       "Output value during IF",
+      {PARAMETER::_SIGNAL_OFFSET_,
+       "Signal Offset",
+       "Voltage offset between Base ISI voltage and rest",
        Widgets::Variable::DOUBLE_PARAMETER,
-       15.0},
+       0.0},
       {PARAMETER::_TASK_LEN_,
        "Task Length",
        "Length (in samples) of the task signal",
@@ -86,16 +84,35 @@ inline std::vector<Widgets::Variable::Info> get_default_vars()
        "Length (in samples) of the reward/response window",
        Widgets::Variable::UINT_PARAMETER,
        uint64_t{2}},
-      {PARAMETER::_RR_DATA_,
-       "RR Data",
-       "Output value during RR window",
-       Widgets::Variable::DOUBLE_PARAMETER,
-       15.0},
       {PARAMETER::N_REPEAT,
        "Repeat Number",
        "Number of times task generator will be repeated",
        Widgets::Variable::UINT_PARAMETER,
-       uint64_t{5}},
+       uint64_t{5}},      {PARAMETER::MAX_FORCE_1,
+       "Max Force 1",
+       "Max Force 1",
+       Widgets::Variable::DOUBLE_PARAMETER,
+       double{45.0}},
+      {PARAMETER::MAX_FORCE_2,
+       "Max Force 2",
+       "Max Force 2",
+       Widgets::Variable::DOUBLE_PARAMETER,
+       double{39.0}},
+      {PARAMETER::MAX_FORCE_3,
+       "Max Force 3",
+       "Max Force 3",
+       Widgets::Variable::DOUBLE_PARAMETER,
+       double{38.0}},
+      {PARAMETER::ALPHA,
+       "Alpha Value",
+       "Alpha Value",
+       Widgets::Variable::DOUBLE_PARAMETER,
+       double{5.0}},
+      {PARAMETER::DIST,
+       "Dist Value",
+       "Dist Value",
+       Widgets::Variable::DOUBLE_PARAMETER,
+       double{1.0}},
   };
 }
 

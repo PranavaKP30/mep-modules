@@ -1,5 +1,5 @@
 CMakeFiles/TaskGenerator.dir/widget.cpp.o: \
- /home/ws3/Documents/rtxi_modules/TaskGenerator/widget.cpp \
+ /home/ws3/Documents/NEU_MNL/TaskGenerator/widget.cpp \
  /usr/include/stdc-predef.h \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QGroupBox \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qgroupbox.h \
@@ -285,7 +285,7 @@ CMakeFiles/TaskGenerator.dir/widget.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qlayoutitem.h \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qboxlayout.h \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qgridlayout.h \
- /home/ws3/Documents/rtxi_modules/TaskGenerator/widget.hpp \
+ /home/ws3/Documents/NEU_MNL/TaskGenerator/widget.hpp \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QComboBox \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qcombobox.h \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qabstractitemdelegate.h \
@@ -305,7 +305,7 @@ CMakeFiles/TaskGenerator.dir/widget.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qtabwidget.h \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qrubberband.h \
  /usr/include/x86_64-linux-gnu/qt5/QtCore/qabstractitemmodel.h \
- /home/ws3/Documents/rtxi_modules/TaskGenerator/gen_tracker.h \
+ /home/ws3/Documents/NEU_MNL/TaskGenerator/gen_tracker.h \
  /usr/local/include/rtxi/gen/generator.h /usr/include/c++/11/iostream \
  /usr/include/c++/11/ostream /usr/include/c++/11/ios \
  /usr/include/c++/11/bits/basic_ios.h \
@@ -317,7 +317,7 @@ CMakeFiles/TaskGenerator.dir/widget.cpp.o: \
  /usr/include/c++/11/bits/basic_ios.tcc \
  /usr/include/c++/11/bits/ostream.tcc /usr/include/c++/11/istream \
  /usr/include/c++/11/bits/istream.tcc /usr/include/c++/11/optional \
- /home/ws3/Documents/rtxi_modules/TaskGenerator/gen_test.h \
+ /home/ws3/Documents/NEU_MNL/TaskGenerator/gen_test.h \
  /usr/local/include/rtxi/widgets.hpp \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/QLineEdit \
  /usr/include/x86_64-linux-gnu/qt5/QtWidgets/qlineedit.h \

@@ -21,7 +21,7 @@
 #include <algorithm>
 #include <cmath>
 #include <mutex>
-
+ 
 #include "scope.hpp"
 
 #include <qwt_abstract_scale_draw.h>

@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/ws3/Documents/rtxi_modules/TaskGenerator
+CMAKE_SOURCE_DIR = /home/ws3/Documents/NEU_MNL/TaskGenerator
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/ws3/Documents/rtxi_modules/TaskGenerator
+CMAKE_BINARY_DIR = /home/ws3/Documents/NEU_MNL/TaskGenerator
 
 # Utility rule file for TaskGenerator_autogen.
 
@@ -67,8 +67,8 @@ include CMakeFiles/TaskGenerator_autogen.dir/compiler_depend.make
 include CMakeFiles/TaskGenerator_autogen.dir/progress.make
 
 CMakeFiles/TaskGenerator_autogen:
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/ws3/Documents/rtxi_modules/TaskGenerator/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target TaskGenerator"
-	/usr/bin/cmake -E cmake_autogen /home/ws3/Documents/rtxi_modules/TaskGenerator/CMakeFiles/TaskGenerator_autogen.dir/AutogenInfo.json ""
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --blue --bold --progress-dir=/home/ws3/Documents/NEU_MNL/TaskGenerator/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target TaskGenerator"
+	/usr/bin/cmake -E cmake_autogen /home/ws3/Documents/NEU_MNL/TaskGenerator/CMakeFiles/TaskGenerator_autogen.dir/AutogenInfo.json ""
 
 TaskGenerator_autogen: CMakeFiles/TaskGenerator_autogen
 TaskGenerator_autogen: CMakeFiles/TaskGenerator_autogen.dir/build.make
@@ -83,6 +83,6 @@ CMakeFiles/TaskGenerator_autogen.dir/clean:
 .PHONY : CMakeFiles/TaskGenerator_autogen.dir/clean
 
 CMakeFiles/TaskGenerator_autogen.dir/depend:
-	cd /home/ws3/Documents/rtxi_modules/TaskGenerator && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ws3/Documents/rtxi_modules/TaskGenerator /home/ws3/Documents/rtxi_modules/TaskGenerator /home/ws3/Documents/rtxi_modules/TaskGenerator /home/ws3/Documents/rtxi_modules/TaskGenerator /home/ws3/Documents/rtxi_modules/TaskGenerator/CMakeFiles/TaskGenerator_autogen.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/ws3/Documents/NEU_MNL/TaskGenerator && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/ws3/Documents/NEU_MNL/TaskGenerator /home/ws3/Documents/NEU_MNL/TaskGenerator /home/ws3/Documents/NEU_MNL/TaskGenerator /home/ws3/Documents/NEU_MNL/TaskGenerator /home/ws3/Documents/NEU_MNL/TaskGenerator/CMakeFiles/TaskGenerator_autogen.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/TaskGenerator_autogen.dir/depend
 

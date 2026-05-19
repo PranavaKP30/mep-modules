@@ -13,7 +13,7 @@ class GeneratorTracker : public Generator {
                   uint64_t task_len, double dt, uint64_t rr_len);
 
         double get() override;
-
+ 
         void init(double freq, uint64_t n_repeat, uint64_t isi_len, uint64_t if_len,
                   uint64_t task_len, double dt, uint64_t rr_len);
                   
