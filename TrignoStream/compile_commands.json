@@ -1,0 +1,22 @@
+[
+{
+  "directory": "/home/ws3/Documents/rtxi_modules/TCPComm",
+  "command": "/usr/bin/c++ -DFMT_LOCALE -DFMT_SHARED -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DTCPComm_EXPORTS -I/home/ws3/Documents/rtxi_modules/TCPComm/TCPComm_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/c++/11 -isystem /usr/include/x86_64-linux-gnu/c++/11 -isystem /usr/include/c++/11/backward -isystem /usr/lib/gcc/x86_64-linux-gnu/11/include -isystem /usr/local/include -isystem /usr/include/x86_64-linux-gnu -isystem /usr/include -fPIC -fPIC -o CMakeFiles/TCPComm.dir/TCPComm_autogen/mocs_compilation.cpp.o -c /home/ws3/Documents/rtxi_modules/TCPComm/TCPComm_autogen/mocs_compilation.cpp",
+  "file": "/home/ws3/Documents/rtxi_modules/TCPComm/TCPComm_autogen/mocs_compilation.cpp"
+},
+{
+  "directory": "/home/ws3/Documents/rtxi_modules/TCPComm",
+  "command": "/usr/bin/c++ -DFMT_LOCALE -DFMT_SHARED -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DTCPComm_EXPORTS -I/home/ws3/Documents/rtxi_modules/TCPComm/TCPComm_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/c++/11 -isystem /usr/include/x86_64-linux-gnu/c++/11 -isystem /usr/include/c++/11/backward -isystem /usr/lib/gcc/x86_64-linux-gnu/11/include -isystem /usr/local/include -isystem /usr/include/x86_64-linux-gnu -isystem /usr/include -fPIC -fPIC -o CMakeFiles/TCPComm.dir/widget.cpp.o -c /home/ws3/Documents/rtxi_modules/TCPComm/widget.cpp",
+  "file": "/home/ws3/Documents/rtxi_modules/TCPComm/widget.cpp"
+},
+{
+  "directory": "/home/ws3/Documents/rtxi_modules/TCPComm",
+  "command": "/usr/bin/c++ -DFMT_LOCALE -DFMT_SHARED -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DTCPComm_EXPORTS -I/home/ws3/Documents/rtxi_modules/TCPComm/TCPComm_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/c++/11 -isystem /usr/include/x86_64-linux-gnu/c++/11 -isystem /usr/include/c++/11/backward -isystem /usr/lib/gcc/x86_64-linux-gnu/11/include -isystem /usr/local/include -isystem /usr/include/x86_64-linux-gnu -isystem /usr/include -fPIC -fPIC -o CMakeFiles/TCPComm.dir/tcp.cpp.o -c /home/ws3/Documents/rtxi_modules/TCPComm/tcp.cpp",
+  "file": "/home/ws3/Documents/rtxi_modules/TCPComm/tcp.cpp"
+},
+{
+  "directory": "/home/ws3/Documents/rtxi_modules/TCPComm",
+  "command": "/usr/bin/c++ -DFMT_LOCALE -DFMT_SHARED -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -DTCPComm_EXPORTS -I/home/ws3/Documents/rtxi_modules/TCPComm/TCPComm_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt5 -isystem /usr/include/x86_64-linux-gnu/qt5/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt5/QtGui -isystem /usr/include/x86_64-linux-gnu/qt5/QtWidgets -isystem /usr/include/c++/11 -isystem /usr/include/x86_64-linux-gnu/c++/11 -isystem /usr/include/c++/11/backward -isystem /usr/lib/gcc/x86_64-linux-gnu/11/include -isystem /usr/local/include -isystem /usr/include/x86_64-linux-gnu -isystem /usr/include -fPIC -fPIC -o CMakeFiles/TCPComm.dir/serial.cpp.o -c /home/ws3/Documents/rtxi_modules/TCPComm/serial.cpp",
+  "file": "/home/ws3/Documents/rtxi_modules/TCPComm/serial.cpp"
+}
+]

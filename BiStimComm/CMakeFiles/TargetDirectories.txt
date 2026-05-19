@@ -1,0 +1,8 @@
+/home/ws3/Documents/rtxi_modules/BiStimComm/CMakeFiles/BiStimComm.dir
+/home/ws3/Documents/rtxi_modules/BiStimComm/CMakeFiles/edit_cache.dir
+/home/ws3/Documents/rtxi_modules/BiStimComm/CMakeFiles/rebuild_cache.dir
+/home/ws3/Documents/rtxi_modules/BiStimComm/CMakeFiles/list_install_components.dir
+/home/ws3/Documents/rtxi_modules/BiStimComm/CMakeFiles/install.dir
+/home/ws3/Documents/rtxi_modules/BiStimComm/CMakeFiles/install/local.dir
+/home/ws3/Documents/rtxi_modules/BiStimComm/CMakeFiles/install/strip.dir
+/home/ws3/Documents/rtxi_modules/BiStimComm/CMakeFiles/BiStimComm_autogen.dir

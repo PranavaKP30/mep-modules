@@ -1,0 +1,8 @@
+/home/ws3/Documents/rtxi_modules/TCPComm/CMakeFiles/TCPComm.dir
+/home/ws3/Documents/rtxi_modules/TCPComm/CMakeFiles/edit_cache.dir
+/home/ws3/Documents/rtxi_modules/TCPComm/CMakeFiles/rebuild_cache.dir
+/home/ws3/Documents/rtxi_modules/TCPComm/CMakeFiles/list_install_components.dir
+/home/ws3/Documents/rtxi_modules/TCPComm/CMakeFiles/install.dir
+/home/ws3/Documents/rtxi_modules/TCPComm/CMakeFiles/install/local.dir
+/home/ws3/Documents/rtxi_modules/TCPComm/CMakeFiles/install/strip.dir
+/home/ws3/Documents/rtxi_modules/TCPComm/CMakeFiles/TCPComm_autogen.dir
