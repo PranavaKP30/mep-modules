@@ -1,8 +1,0 @@
-/home/ws3/Documents/rtxi_modules/UI/CMakeFiles/UI.dir
-/home/ws3/Documents/rtxi_modules/UI/CMakeFiles/edit_cache.dir
-/home/ws3/Documents/rtxi_modules/UI/CMakeFiles/rebuild_cache.dir
-/home/ws3/Documents/rtxi_modules/UI/CMakeFiles/list_install_components.dir
-/home/ws3/Documents/rtxi_modules/UI/CMakeFiles/install.dir
-/home/ws3/Documents/rtxi_modules/UI/CMakeFiles/install/local.dir
-/home/ws3/Documents/rtxi_modules/UI/CMakeFiles/install/strip.dir
-/home/ws3/Documents/rtxi_modules/UI/CMakeFiles/UI_autogen.dir

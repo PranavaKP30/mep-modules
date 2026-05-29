@@ -1,8 +1,0 @@
-/home/ws3/Documents/NEU_MNL/TaskGenerator/CMakeFiles/TaskGenerator.dir
-/home/ws3/Documents/NEU_MNL/TaskGenerator/CMakeFiles/edit_cache.dir
-/home/ws3/Documents/NEU_MNL/TaskGenerator/CMakeFiles/rebuild_cache.dir
-/home/ws3/Documents/NEU_MNL/TaskGenerator/CMakeFiles/list_install_components.dir
-/home/ws3/Documents/NEU_MNL/TaskGenerator/CMakeFiles/install.dir
-/home/ws3/Documents/NEU_MNL/TaskGenerator/CMakeFiles/install/local.dir
-/home/ws3/Documents/NEU_MNL/TaskGenerator/CMakeFiles/install/strip.dir
-/home/ws3/Documents/NEU_MNL/TaskGenerator/CMakeFiles/TaskGenerator_autogen.dir

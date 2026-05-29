@@ -1,8 +1,0 @@
-#!/usr/bin/env bash
-
-# clean
-./clean
-
-# build new files
-cmake .
-make

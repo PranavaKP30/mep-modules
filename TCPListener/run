@@ -1,7 +1,0 @@
-#!/usr/bin/env bash 
-
-# run build script
-./build
-
-# run rtxi
-sudo rtxi
